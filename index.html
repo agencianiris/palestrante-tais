@@ -122,8 +122,17 @@ p{margin:0}
 .stat{background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:16px 18px}
 .stat b{display:block;font-family:Fraunces,Georgia,serif;font-size:34px;line-height:1.05;color:var(--em)}
 .stat span{font-size:15px;color:var(--muted)}
-.links{display:flex;flex-wrap:wrap;gap:10px 22px;font-weight:700}
-.links a{color:var(--em);text-underline-offset:4px}
+.social{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.soc{display:inline-flex;align-items:center;gap:12px;min-height:52px;padding:8px 18px 8px 12px;border-radius:12px;text-decoration:none;border:1px solid rgba(255,255,255,.22);color:#fff;background:rgba(255,255,255,.06);font-size:13px;line-height:1.25;transition:background .2s,border-color .2s}
+.soc:hover{background:rgba(255,255,255,.12)}
+.soc:focus-visible{outline:3px solid var(--jade);outline-offset:2px}
+.soc svg{width:28px;height:28px;flex:none}
+.soc span{color:#bcd8cd}
+.soc b{display:block;font-size:16px;color:#fff}
+.soc.light{color:var(--em);background:var(--paper);border-color:var(--line);--soc-play:#fff}
+.soc.light span{color:var(--muted)}
+.soc.light b{color:var(--ink)}
+.soc.light:hover{border-color:var(--em)}
 
 /* bio */
 .bioGrid{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(28px,5vw,72px);align-items:center}
@@ -211,6 +220,7 @@ body{font-size:16px}
           <a class="btn" href="#" data-wa>Convide a Tais para o seu evento</a>
           <a class="btn ghost" href="#palestra">Conhecer a palestra</a>
         </div>
+        <div class="social"><a class="soc" href="https://www.instagram.com/taisjoia" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.3" cy="6.7" r="1" fill="currentColor" stroke="none"/></svg><span><b>@taisjoia</b>15,6 mil seguidores no Instagram</span></a><a class="soc" href="https://www.youtube.com/@taisjoia" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="4" fill="currentColor"/><path d="M10 9.2v5.6l4.8-2.8Z" fill="var(--soc-play,#0b3a31)"/></svg><span><b>@taisjoia</b>15 mil inscritos no YouTube</span></a></div>
       </div>
       <div class="stage">
         <svg viewBox="0 0 600 640" preserveAspectRatio="xMidYMid meet" fill="none" aria-hidden="true">
@@ -293,16 +303,8 @@ body{font-size:16px}
   <div class="wrap owlGrid">
     <div>
       <h2>Host do podcast Alma de Coruja</h2>
-      <p>No podcast Alma de Coruja, a Tais recebe convidados para conversar sobre espiritualidade e vidas passadas, com uma audiência fiel que acompanha e participa. Quando ela sobe ao palco, essa comunidade vem junto.</p>
-      <div class="stats">
-        <div class="stat"><b>15,5 mil</b><span>no Instagram</span></div>
-        <div class="stat"><b>+15 mil</b><span>no YouTube</span></div>
-        <div class="stat"><b>+30 mil</b><span>de audiência somada</span></div>
-      </div>
-      <div class="links">
-        <a href="https://www.instagram.com/alma_de_coruja" target="_blank" rel="noopener">Instagram @alma_de_coruja</a>
-        <a href="https://www.youtube.com/@almadecoruja" target="_blank" rel="noopener">YouTube @almadecoruja</a>
-      </div>
+      <p>No podcast Alma de Coruja, a Tais recebe convidados para conversar sobre espiritualidade e vidas passadas, com uma audiência fiel que acompanha e participa. Quando ela sobe ao palco, essa comunidade vem junto: são mais de 30 mil pessoas acompanhando a Tais no Instagram e no YouTube.</p>
+      <div class="social"><a class="soc light" href="https://www.instagram.com/taisjoia" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.3" cy="6.7" r="1" fill="currentColor" stroke="none"/></svg><span><b>@taisjoia</b>15,6 mil seguidores no Instagram</span></a><a class="soc light" href="https://www.youtube.com/@taisjoia" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="4" fill="currentColor"/><path d="M10 9.2v5.6l4.8-2.8Z" fill="var(--soc-play,#0b3a31)"/></svg><span><b>@taisjoia</b>15 mil inscritos no YouTube</span></a></div>
     </div>
     <div class="collage solo">
       <div class="bg" aria-hidden="true"><svg viewBox="0 0 600 600" fill="none"><g stroke="#6fd8b4" stroke-width="1.4"><circle cx="300" cy="300" r="280" opacity=".25"/><circle cx="300" cy="300" r="210" opacity=".35"/><circle cx="300" cy="300" r="140" opacity=".45"/></g><circle cx="300" cy="20" r="7" fill="#ff8a72"/></svg></div>
@@ -372,12 +374,13 @@ body{font-size:16px}
     <p>Conte sobre o seu evento, a data e o público. A Tais responde pelo WhatsApp.</p>
     <a class="btn" href="#" data-wa><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7a2.8 2.8 0 0 0 1.8-1.3 2.3 2.3 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3Z"/></svg>Falar com a Tais no WhatsApp</a>
     <div class="num">WhatsApp (11) 91913-1866</div>
+    <div class="social"><a class="soc" href="https://www.instagram.com/taisjoia" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.3" cy="6.7" r="1" fill="currentColor" stroke="none"/></svg><span><b>@taisjoia</b>15,6 mil seguidores no Instagram</span></a><a class="soc" href="https://www.youtube.com/@taisjoia" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="4" fill="currentColor"/><path d="M10 9.2v5.6l4.8-2.8Z" fill="var(--soc-play,#0b3a31)"/></svg><span><b>@taisjoia</b>15 mil inscritos no YouTube</span></a></div>
   </div>
 </section>
 
 <footer class="band" style="padding-block:36px">
   <div class="wrap">
-    <div class="row"><span>Tais Jöia · Alma de Coruja</span><a href="https://www.taisjoiaterapias.com.br" target="_blank" rel="noopener">taisjoiaterapias.com.br</a><a href="https://www.instagram.com/alma_de_coruja" target="_blank" rel="noopener">Instagram</a><a href="https://www.youtube.com/@almadecoruja" target="_blank" rel="noopener">YouTube</a></div>
+    <div class="row"><span>Tais Jöia · Alma de Coruja</span><a href="https://www.taisjoiaterapias.com.br" target="_blank" rel="noopener">taisjoiaterapias.com.br</a><a href="https://www.instagram.com/taisjoia" target="_blank" rel="noopener">Instagram</a><a href="https://www.youtube.com/@taisjoia" target="_blank" rel="noopener">YouTube</a></div>
     <p class="alert">‼️IMPORTANTE: Este é um trabalho de natureza espiritualista, baseado em estudos espíritas sobre reencarnação e vidas passadas, amparado pela liberdade de crença (art. 5º, VI, da Constituição Federal). Não constitui diagnóstico, tratamento médico, psicológico ou psiquiátrico e não substitui — nem se confunde com — o acompanhamento de profissionais de saúde habilitados. Em caso de sofrimento emocional ou mental, procure um profissional. Os resultados são de natureza subjetiva e espiritual.</p>
   </div>
 </footer>
